@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{body{@apply m-0 bg-paper font-sans text-ink antialiased}a,button,summary,select{@apply touch-manipulation}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{@apply outline outline-2 outline-offset-4 outline-ink}::selection{@apply bg-gold text-ink}}
+@layer utilities{.press:active:not(:focus-visible){@apply scale-press duration-100 motion-reduce:scale-100}.press{@apply transition-transform duration-160 ease-craft}.reveal{@apply transition-[transform,opacity] duration-500 ease-craft motion-reduce:transform-none motion-reduce:duration-160}.reveal-subtle{@apply duration-350}.reveal-cinematic{@apply duration-700}.reveal-pending{@apply translate-y-3 opacity-0 motion-reduce:translate-y-0}@media(hover:hover) and (pointer:fine){.photo-link:hover img{@apply scale-photo}}@media(prefers-reduced-motion:reduce){.photo-link:hover img{@apply transform-none}}}

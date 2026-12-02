@@ -1,0 +1,1 @@
+export const dynamic='force-static';import{getContent,buildConfig,basePath}from'../lib/content';import{routeList,resolveRoute,href}from'../lib/routes';export default function sitemap(){const c=getContent();return routeList(c).map(x=>{const r=resolveRoute(c,x.slug??[])!;return{url:buildConfig.siteUrl+href(c,basePath,r.kind,r.id)}})}

@@ -1,0 +1,22 @@
+{
+  "title": "Kahua \u2014 website documentation",
+  "description": "Static Spanish-language restaurant preview based on Premium Editorial.",
+  "sections": [
+    {
+      "title": "Scope T0",
+      "text": "Next.js static export. Menu, category and dish pages, WhatsApp and Maps contact. No checkout, stored forms or backend. Preview noindex."
+    },
+    {
+      "title": "Content and configuration",
+      "text": "CMS: apps/web/content/es-EC/site.json. JSON CMS and ConfigManager factories; providers in apps/*/config/default.json. Theme tokens: design-assets/tokens.json. Components: packages/design-system."
+    },
+    {
+      "title": "Media and motion",
+      "text": "Licensed illustrative photos, local responsive WebP. CSS reveals once per section, press feedback, fine-pointer image hover, reduced motion support. No smooth scroll or parallax."
+    },
+    {
+      "title": "Verification and deployment",
+      "text": "Build/export and browser review required. Lighthouse enabled; no baseline website. Tests, lint, coverage and Storybook disabled. GitHub Pages preview at https://freela-mgmt.github.io/kahua-cumbaya/; no Firebase deployment."
+    }
+  ]
+}

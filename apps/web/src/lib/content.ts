@@ -1,0 +1,1 @@
+import{makeContentFactory,getBuildConfiguration}from'../infra/factories/content/content.factory';export function getContent(){return makeContentFactory().make()}export const buildConfig=getBuildConfiguration();export const basePath=buildConfig.basePath;

@@ -1,0 +1,21 @@
+{
+  "name": "@editorial/web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p3030",
+    "build": "next build --webpack",
+    "start": "node ../../scripts/serve-static.mjs out 3030 /kahua-cumbaya"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@editorial/core": "workspace:*",
+    "@editorial/design-system": "workspace:*",
+    "@editorial/config-tailwind": "workspace:*",
+    "zod": "^4.0.0",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.0"
+  }
+}

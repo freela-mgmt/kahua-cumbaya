@@ -1,0 +1,2 @@
+import{existsSync}from'node:fs';import{join}from'node:path';import type{CmsPort}from'../../../../domain/ports/cms/cms.port';import{validateContent}from'./content.schema';
+export class JsonCmsAdapter implements CmsPort{constructor(private readonly input:unknown){}read(){const c=validateContent(this.input);for(const image of c.media)for(const path of [image.src,...image.srcSet.map(x=>x.src)])if(!existsSync(join(process.cwd(),'public',path.slice(1))))throw new Error('Missing local media: '+path);return c}}

@@ -1,0 +1,274 @@
+{
+  "business": {
+    "id": "kahua-cumbaya",
+    "name": "Kahua",
+    "tagline": "Comida árabe · Café · Cumbayá",
+    "description": "Comida árabe e internacional, desayunos y café en Cumbayá, Quito.",
+    "locale": "es-EC",
+    "currency": "USD",
+    "kind": "products",
+    "isDemo": false,
+    "address": "Chimborazo 700 · Cumbayá, Quito, Ecuador",
+    "phone": "+593991243686",
+    "email": null,
+    "mapsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJlxZ1fhqR1ZERIXuVMaI9oog",
+    "whatsappValidation": {
+      "status": "valid",
+      "provider": "waha",
+      "checkedAt": "2026-12-02T20:00:52.354834Z",
+      "sourceUrl": "https://www.google.com/maps/place/?q=place_id:ChIJlxZ1fhqR1ZERIXuVMaI9oog"
+    }
+  },
+  "commerce": {
+    "mode": "whatsapp",
+    "showPrices": false
+  },
+  "motion": {
+    "enabled": true,
+    "intensity": "subtle",
+    "parallax": false,
+    "smoothScroll": false
+  },
+  "routing": {
+    "catalog": "menu",
+    "category": "categoria",
+    "product": "plato",
+    "search": "buscar",
+    "about": "nosotros",
+    "contact": "contacto",
+    "cart": "carrito"
+  },
+  "pages": [
+    "home",
+    "catalog",
+    "category",
+    "product",
+    "contact"
+  ],
+  "sections": [
+    "hero",
+    "categories",
+    "featured",
+    "editorial",
+    "faq",
+    "contact"
+  ],
+  "categories": [
+    {
+      "id": "sabores-arabes",
+      "name": "Sabores árabes"
+    },
+    {
+      "id": "desayunos",
+      "name": "Desayunos"
+    },
+    {
+      "id": "cafe",
+      "name": "Café"
+    }
+  ],
+  "offerings": [
+    {
+      "id": "hummus",
+      "kind": "product",
+      "name": "Hummus",
+      "description": "Uno de los sabores árabes que encontrarás en nuestras propuestas. Consulta las opciones de hoy.",
+      "categoryId": "sabores-arabes",
+      "imageId": "hero",
+      "price": null,
+      "featured": true,
+      "variants": []
+    },
+    {
+      "id": "cafe",
+      "kind": "product",
+      "name": "Un café en Kahua",
+      "description": "Café para acompañar tu desayuno o hacer una pausa en el día. Consulta las opciones disponibles.",
+      "categoryId": "cafe",
+      "imageId": "editorial",
+      "price": null,
+      "featured": true,
+      "variants": []
+    },
+    {
+      "id": "shawarma",
+      "kind": "product",
+      "name": "Shawarma",
+      "description": "Parte de nuestras propuestas de comida árabe. Pregúntanos por disponibilidad y pedidos.",
+      "categoryId": "sabores-arabes",
+      "imageId": null,
+      "price": null,
+      "featured": false,
+      "variants": []
+    },
+    {
+      "id": "falafel",
+      "kind": "product",
+      "name": "Falafel",
+      "description": "Un clásico de nuestra selección árabe. Consulta las opciones y acompañamientos del día.",
+      "categoryId": "sabores-arabes",
+      "imageId": null,
+      "price": null,
+      "featured": false,
+      "variants": []
+    },
+    {
+      "id": "shakshuka",
+      "kind": "product",
+      "name": "Shakshuka",
+      "description": "Una de nuestras propuestas para desayunar. Consulta cómo la estamos preparando hoy.",
+      "categoryId": "desayunos",
+      "imageId": null,
+      "price": null,
+      "featured": false,
+      "variants": []
+    }
+  ],
+  "media": [
+    {
+      "id": "hero",
+      "src": "/media/hero-960.webp",
+      "srcSet": [
+        {
+          "src": "/media/hero-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/media/hero-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/media/hero-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 960,
+      "height": 1200,
+      "alt": "Hummus con pan de pita y aceite de oliva",
+      "illustrative": true,
+      "rights": "licensed",
+      "sourceUrl": "https://unsplash.com/photos/a-plate-of-hummus-pita-bread-and-a-bowl-of-olive-oil-n5I4Ix008-0",
+      "credit": "Imad 786 on Unsplash"
+    },
+    {
+      "id": "editorial",
+      "src": "/media/editorial-960.webp",
+      "srcSet": [
+        {
+          "src": "/media/editorial-480.webp",
+          "width": 480
+        },
+        {
+          "src": "/media/editorial-960.webp",
+          "width": 960
+        },
+        {
+          "src": "/media/editorial-1440.webp",
+          "width": 1440
+        }
+      ],
+      "width": 960,
+      "height": 1200,
+      "alt": "Una taza de café",
+      "illustrative": true,
+      "rights": "licensed",
+      "sourceUrl": "https://unsplash.com/photos/shallow-focus-photography-of-coffee-late-in-mug-on-table-zUNs99PGDg0",
+      "credit": "Nathan Dumlao on Unsplash"
+    }
+  ],
+  "copy": {
+    "preview": "Vista previa de diseño · Fotografías ilustrativas",
+    "skip": "Saltar al contenido",
+    "announcement": "Cumbayá, Quito · Comida árabe y café",
+    "nav": {
+      "catalog": "El menú",
+      "category": "Categoría",
+      "product": "Plato",
+      "search": "Buscar",
+      "about": "Kahua",
+      "contact": "Visítanos",
+      "cart": "Carrito"
+    },
+    "hero": {
+      "eyebrow": "COMIDA ÁRABE & CAFÉ / CUMBAYÁ",
+      "title": "Una mesa.\nMuchos sabores.",
+      "text": "Desayunos, café y cocina árabe en Cumbayá. Descubre nuestra propuesta y conversemos sobre lo que se te antoja hoy.",
+      "button": "Explorar el menú",
+      "imageId": "hero"
+    },
+    "catalog": {
+      "title": "Sabores de Kahua",
+      "eyebrow": "EL MENÚ",
+      "featuredTitle": "Para empezar, algo rico.",
+      "all": "Ver el menú",
+      "searchLabel": "Encuentra un sabor",
+      "searchPlaceholder": "Hummus, café, shawarma…",
+      "categoryLabel": "Categoría",
+      "allCategories": "Todo el menú",
+      "empty": "No encontramos ese sabor. Prueba otra palabra o consulta por WhatsApp."
+    },
+    "editorial": {
+      "eyebrow": "LA PAUSA TAMBIÉN SE DISFRUTA",
+      "title": "El café puede esperar.\nTú, quédate un rato.",
+      "text": "Un desayuno con sabores árabes, algo para compartir o una taza de café. En Kahua reunimos cocina árabe e internacional en Cumbayá. Escríbenos para conocer la propuesta de hoy.",
+      "button": "Conversemos",
+      "imageId": "editorial"
+    },
+    "faq": {
+      "title": "Antes de venir",
+      "items": [
+        {
+          "q": "¿Dónde está Kahua?",
+          "a": "Nuestra dirección publicada es Chimborazo 700, Cumbayá, Quito. Puedes abrir la ubicación en Google Maps desde la sección de contacto."
+        },
+        {
+          "q": "¿Cómo consulto el menú y los precios?",
+          "a": "Escríbenos por WhatsApp para confirmar platos, precios y disponibilidad del día."
+        },
+        {
+          "q": "¿Puedo pedir a domicilio o visitar el local?",
+          "a": "Consulta por WhatsApp la modalidad de atención y los horarios actuales antes de venir o hacer tu pedido."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Nos vemos en Cumbayá.",
+      "text": "¿Un desayuno, un café o algo para compartir? Escríbenos para confirmar el menú de hoy, horarios y modalidad de atención.",
+      "unavailable": "Canal no disponible.",
+      "call": "Llamar",
+      "email": "Enviar un correo",
+      "directions": "Cómo llegar",
+      "whatsapp": "Escribir por WhatsApp"
+    },
+    "newsletter": {
+      "title": "Novedades",
+      "text": "Suscripción no disponible en esta vista previa.",
+      "button": "No disponible",
+      "result": "No se ha enviado ningún dato."
+    },
+    "cart": {
+      "title": "Carrito de demostración",
+      "demo": "No se procesan pedidos ni pagos en esta vista previa.",
+      "empty": "El carrito está vacío.",
+      "add": "Añadir a la demostración",
+      "added": "Añadido a la demostración.",
+      "remove": "Eliminar",
+      "total": "Total de demostración",
+      "quantity": "Cantidad",
+      "variant": "Opción"
+    },
+    "actions": {
+      "detail": "Descubrir",
+      "inquiry": "Hola, quisiera consultar",
+      "back": "Volver al menú",
+      "priceOnRequest": "Consultar",
+      "illustrative": "Fotografía ilustrativa",
+      "imageUnavailable": "Consulta la propuesta de hoy",
+      "navigation": "Navegación principal"
+    },
+    "seo": {
+      "title": "Kahua | Comida árabe y café en Cumbayá",
+      "description": "Descubre los sabores árabes, desayunos y café de Kahua en Cumbayá, Quito. Consulta el menú de hoy y la atención por WhatsApp."
+    }
+  }
+}

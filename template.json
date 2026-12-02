@@ -1,0 +1,49 @@
+{
+  "id": "premium-editorial-001",
+  "name": "Premium Editorial",
+  "version": "1.0.0",
+  "status": "local-preview",
+  "description": "Vitrine editorial para produtos, serviços e pequenos negócios; páginas opcionais, catálogo e contato verificado.",
+  "businessKinds": [
+    "products",
+    "services",
+    "mixed"
+  ],
+  "modes": [
+    "showcase",
+    "whatsapp",
+    "ecommerce-demo"
+  ],
+  "stack": [
+    "Next.js static export",
+    "React",
+    "Tailwind",
+    "Zod",
+    "pnpm",
+    "Turborepo"
+  ],
+  "pages": [
+    "home",
+    "catalog",
+    "category",
+    "product",
+    "search",
+    "about",
+    "contact",
+    "cart (demo only)"
+  ],
+  "media": "Fotos locais responsivas; stock licenciado e identificado como ilustrativo quando necessário. Vídeo opcional mediante implementação específica.",
+  "entrypoints": {
+    "instructions": "TEMPLATE.md",
+    "media": "MEDIA-GUIDE.md",
+    "content": "apps/web/content/pt-BR/site.json",
+    "tokens": "design-assets/tokens.json"
+  },
+  "limitations": [
+    "Sem checkout/pagamento real",
+    "Sem envio de formulário/newsletter real",
+    "Carrinho somente demonstração local",
+    "Não contém dados reais de cliente"
+  ],
+  "sourceBackup": "../_backup/premium-commerce-001"
+}

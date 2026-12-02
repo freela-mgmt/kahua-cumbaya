@@ -1,0 +1,3 @@
+import type{ReactNode,AnchorHTMLAttributes}from'react';export function Arrow(){return <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" strokeWidth="1.5"/></svg>}
+export function ButtonLink({children,...props}:AnchorHTMLAttributes<HTMLAnchorElement>&{children:ReactNode}){return <a {...props} className="press inline-flex min-h-12 items-center justify-between gap-7 bg-ink px-6 py-4 text-sm text-paper transition-transform duration-160 ease-craft">{children}<Arrow/></a>}
+export function Kicker({children}:{children:ReactNode}){return <p className="mb-5 text-xs tracking-widest text-lightMuted">{children}</p>}

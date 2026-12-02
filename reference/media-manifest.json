@@ -1,0 +1,82 @@
+{
+  "assets": [
+    {
+      "id": "hero-480",
+      "sourceUrl": "https://unsplash.com/photos/a-plate-of-hummus-pita-bread-and-a-bowl-of-olive-oil-n5I4Ix008-0",
+      "author": "Imad 786",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/hero-480.webp",
+      "width": 480,
+      "height": 600,
+      "sha256": "87e969e435112e76bfb0e399ab00503533465971d4c562c0b3094ce654ef7197"
+    },
+    {
+      "id": "hero-960",
+      "sourceUrl": "https://unsplash.com/photos/a-plate-of-hummus-pita-bread-and-a-bowl-of-olive-oil-n5I4Ix008-0",
+      "author": "Imad 786",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/hero-960.webp",
+      "width": 960,
+      "height": 1200,
+      "sha256": "7fd4a404eee38c7e87c3d26fe27341a830f4c5d751375f804bd0af18aec06f2a"
+    },
+    {
+      "id": "hero-1440",
+      "sourceUrl": "https://unsplash.com/photos/a-plate-of-hummus-pita-bread-and-a-bowl-of-olive-oil-n5I4Ix008-0",
+      "author": "Imad 786",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/hero-1440.webp",
+      "width": 1440,
+      "height": 1800,
+      "sha256": "d63e7b5acbeda222eef7e993b7a508c3752ed1dfba305ac18b62f53b143b1ff4"
+    },
+    {
+      "id": "editorial-480",
+      "sourceUrl": "https://unsplash.com/photos/shallow-focus-photography-of-coffee-late-in-mug-on-table-zUNs99PGDg0",
+      "author": "Nathan Dumlao",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/editorial-480.webp",
+      "width": 480,
+      "height": 600,
+      "sha256": "9dc42af70e5c80ccd1d9355accbddf1512fee6e72fc65f376cb4fc28235138db"
+    },
+    {
+      "id": "editorial-960",
+      "sourceUrl": "https://unsplash.com/photos/shallow-focus-photography-of-coffee-late-in-mug-on-table-zUNs99PGDg0",
+      "author": "Nathan Dumlao",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/editorial-960.webp",
+      "width": 960,
+      "height": 1200,
+      "sha256": "23df2c5487341afbd28ad317c549f73ca5e63ca20087f1c337d5bbdc086980ae"
+    },
+    {
+      "id": "editorial-1440",
+      "sourceUrl": "https://unsplash.com/photos/shallow-focus-photography-of-coffee-late-in-mug-on-table-zUNs99PGDg0",
+      "author": "Nathan Dumlao",
+      "license": "https://unsplash.com/license",
+      "rights_status": "known-permitted",
+      "accessed": "2026-12-02",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/editorial-1440.webp",
+      "width": 1440,
+      "height": 1800,
+      "sha256": "a80279ce4994929c6350f32059233dad79603a0e9d75480da4d37ee020a30536"
+    }
+  ]
+}
