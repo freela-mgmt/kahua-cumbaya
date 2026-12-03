@@ -18,3 +18,15 @@ Verdict: Approve. No parallax, smooth-scroll or bounce. Section entrances are on
 | Unlimited pointer movement | Fine-pointer x tilt limited to .14 rad range, 240ms power3.out | Responsive small feedback; no touch interference |
 
 Verdict: Approve for the experiment. GSAP alone writes rotation: scroll y/z with .45 scrub and pointer x with a 240ms ease-out. No pinning, loops, bouncing copy or animated keyboard actions. Text/CTA remain HTML and visible from initial render. Static poster is used for reduced-motion/save-data. Desktop 1440×1000 and mobile 390×844 checked. Actual WebGL context loss exercised in browser, not merely a disabled flag; poster restored. Original procedural model and poster are illustrative. Browser driver readback warning during screenshots and upstream Three.Clock deprecation warning observed; no application exceptions during normal rendering. Local Lighthouse preliminary performance 87, accessibility 100; published measurement follows.
+
+## Real footage revision — 2026-12-03
+
+| Before | After | Why |
+| --- | --- | --- |
+| Rejected procedural 3D cup | Licensed coffee footage | User requested real footage |
+| JS/WebGL renderer | Native video, 395KB, no audio | Reduce implementation and decoding cost |
+| Decorative motion on all devices | Desktop loop, explicit pause; poster on mobile/reduced motion/save-data | Keep movement controllable and avoid mobile transfer |
+
+Review plan: verify playback, pause/resume, offscreen pause, mobile poster without video download, reduced motion, contrast and fallback. No content or CTA entrance delay. Final browser results recorded in research handoff.
+
+Browser result: desktop native video plays muted in a loop; manual pause returns paused=true; scrolling to footer pauses playback. At 390px the video element is absent and the poster loads, with no horizontal overflow. Reduced motion on desktop also removes the video. The hero text and menu link remain legible on both layouts. Approved for publication.

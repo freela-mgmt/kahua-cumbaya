@@ -77,6 +77,44 @@
       "width": 1440,
       "height": 1800,
       "sha256": "a80279ce4994929c6350f32059233dad79603a0e9d75480da4d37ee020a30536"
+    },
+    {
+      "id": "coffee-hero",
+      "sourceUrl": "https://www.pexels.com/video/pouring-coffee-on-a-cup-9356233/",
+      "downloadUrl": "https://videos.pexels.com/video-files/9356233/9356233-uhd_2560_1440_30fps.mp4",
+      "author": "Phillip Dillow",
+      "license": "https://www.pexels.com/license/",
+      "accessed": "2026-12-03",
+      "rights_status": "known-permitted",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/coffee-hero.mp4",
+      "media_type": "video/mp4",
+      "width": 1280,
+      "height": 720,
+      "duration_seconds": 8,
+      "audio": false,
+      "bytes": 403577,
+      "sha256": "ca20b951443e4ded498148df08a2518a7f77c86e1e66546a9c058a054c428fd9",
+      "transformation": "Source seconds 2–10, 24fps, H264 CRF25, muted"
+    },
+    {
+      "id": "coffee-poster",
+      "sourceUrl": "https://www.pexels.com/video/pouring-coffee-on-a-cup-9356233/",
+      "downloadUrl": "https://videos.pexels.com/video-files/9356233/9356233-uhd_2560_1440_30fps.mp4",
+      "author": "Phillip Dillow",
+      "license": "https://www.pexels.com/license/",
+      "accessed": "2026-12-03",
+      "rights_status": "known-permitted",
+      "illustrative": true,
+      "local_path": "apps/web/public/media/coffee-poster.webp",
+      "media_type": "image/webp",
+      "width": 1440,
+      "height": 810,
+      "duration_seconds": null,
+      "audio": false,
+      "bytes": 16278,
+      "sha256": "9a824ca0a317f0ecdd2e54239034e4ac0605263f87835b9bba79daa39bfa9270",
+      "transformation": "Frame extracted at source second 4"
     }
   ]
 }

@@ -1,37 +1,37 @@
 "use client";
-import dynamic from 'next/dynamic';
-import { Component, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
-const Scene = dynamic(() => import('../lib/client/hero-scene').then(module => module.HeroScene), { ssr:false });
-class SceneBoundary extends Component<{children:ReactNode;onFailure:()=>void},{failed:boolean}> {
-  state={failed:false};
-  static getDerivedStateFromError(){return {failed:true};}
-  componentDidCatch(){this.props.onFailure();}
-  render(){return this.state.failed?null:this.props.children;}
-}
-export function CoffeeHero({basePath,label,hint}:{basePath:string;label:string;hint:string}) {
+import { useEffect, useRef, useState } from 'react';
+interface CoffeeHeroProps { basePath:string; videoSrc:string; posterSrc:string; label:string; sourceUrl:string; pauseLabel:string; playLabel:string }
+export function CoffeeHero({basePath,videoSrc,posterSrc,label,sourceUrl,pauseLabel,playLabel}:CoffeeHeroProps) {
   const panel=useRef<HTMLElement>(null);
-  const [enabled,setEnabled]=useState(false);
-  const [visible,setVisible]=useState(true);
-  const [ready,setReady]=useState(false);
+  const video=useRef<HTMLVideoElement>(null);
+  const [allowed,setAllowed]=useState(false);
+  const [visible,setVisible]=useState(false);
+  const [paused,setPaused]=useState(false);
+  const [playing,setPlaying]=useState(false);
+  const [hasFrame,setHasFrame]=useState(false);
   const [failed,setFailed]=useState(false);
-  const show=useCallback(()=>setReady(true),[]);
-  const fail=useCallback(()=>{setFailed(true);setReady(false);},[]);
   useEffect(()=>{
-    const media=matchMedia('(prefers-reduced-motion: reduce)');
+    const preference=matchMedia('(min-width:768px) and (prefers-reduced-motion:no-preference)');
     const connection=(navigator as Navigator & {connection?:{saveData?:boolean}}).connection;
-    const update=()=>{setEnabled(!media.matches&&!connection?.saveData);setReady(false);};
-    const timer=window.setTimeout(update,1000);
-    media.addEventListener('change',update);
-    const observer=new IntersectionObserver(entries=>{setVisible(entries[0].isIntersecting);if(!entries[0].isIntersecting)setReady(false);},{rootMargin:'120px'});
+    const update=()=>setAllowed(preference.matches&&!connection?.saveData);
+    update();preference.addEventListener('change',update);
+    const observer=new IntersectionObserver(entries=>setVisible(entries[0].isIntersecting),{threshold:.05});
     if(panel.current)observer.observe(panel.current);
-    return()=>{clearTimeout(timer);media.removeEventListener('change',update);observer.disconnect();};
+    return()=>{preference.removeEventListener('change',update);observer.disconnect();};
   },[]);
-  const rendered=enabled&&visible&&!failed;
-  return <figure ref={panel} data-coffee-scene data-scene-ready={ready&&rendered} className="relative isolate aspect-square overflow-hidden rounded-photo bg-panel md:aspect-portrait">
-    <div aria-hidden="true" className="absolute inset-10 rounded-full border border-gold/30"/>
-    <div aria-hidden="true" className="absolute inset-16 rounded-full bg-gold/20"/>
-    <img src={basePath+'/media/coffee-scene.svg'} alt="" width="800" height="1000" fetchPriority="high" className={'absolute inset-0 h-full w-full object-contain transition-opacity duration-240 '+(ready&&rendered?'opacity-0':'opacity-100')}/>
-    {rendered&&<div aria-hidden="true" className={'absolute inset-0 transition-opacity duration-240 '+(ready?'opacity-100':'opacity-0')}><SceneBoundary onFailure={fail}><Scene onReady={show} onFailure={fail}/></SceneBoundary></div>}
-    <figcaption className="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4 text-xs text-ink"><span className="max-w-40 uppercase tracking-widest">{label}</span><span className="max-w-40 text-right text-lightMuted">{hint}</span></figcaption>
+  useEffect(()=>{
+    const element=video.current;if(!element)return;
+    if(allowed&&visible&&!paused&&!failed)void element.play().catch(()=>setPlaying(false));
+    else element.pause();
+  },[allowed,visible,paused,failed]);
+  const rendered=allowed&&!failed;
+  return <figure ref={panel} data-coffee-video className="absolute inset-0">
+    <img src={basePath+posterSrc} alt="" width="1440" height="810" fetchPriority="high" className="h-full w-full object-cover object-center"/>
+    {rendered&&<video ref={video} src={basePath+videoSrc} poster={basePath+posterSrc} muted loop playsInline preload="none" aria-hidden="true" onPlaying={()=>{setHasFrame(true);setPlaying(true);}} onPause={()=>setPlaying(false)} onError={()=>setFailed(true)} className={'absolute inset-0 h-full w-full object-cover transition-opacity duration-240 '+(hasFrame?'opacity-100':'opacity-0')}/>}
+    <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/65 to-ink/20"/>
+    <figcaption className="absolute bottom-5 right-5 z-20 flex flex-wrap items-center justify-end gap-3 text-xs text-paper md:bottom-7 md:right-8">
+      <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink/70 px-4 py-3 underline underline-offset-4">{label}</a>
+      {rendered&&<button type="button" onClick={()=>{if(playing)setPaused(true);else {setPaused(false);void video.current?.play().catch(()=>setPlaying(false));}}} className="min-h-12 rounded-full border border-paper/40 bg-ink/70 px-4 py-3" aria-pressed={paused}>{playing?pauseLabel:playLabel}</button>}
+    </figcaption>
   </figure>;
 }

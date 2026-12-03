@@ -191,12 +191,16 @@
     },
     "hero": {
       "eyebrow": "COMIDA ÁRABE & CAFÉ / CUMBAYÁ",
-      "title": "Un café.\nOtra dimensión.",
-      "text": "Sabores árabes, desayunos y café en Cumbayá. Empieza con una pausa; sigue con lo que más se te antoje.",
+      "title": "Una pausa.\nUn buen café.",
+      "text": "Sabores árabes, desayunos y café en Cumbayá. Elige algo rico y disfruta el momento.",
       "button": "Explorar el menú",
       "imageId": "hero",
-      "sceneLabel": "El ritual del café",
-      "sceneHint": "Una ilustración de nuestra pausa favorita."
+      "videoSrc": "/media/coffee-hero.mp4",
+      "posterSrc": "/media/coffee-poster.webp",
+      "mediaLabel": "Video ilustrativo · Pexels",
+      "sourceUrl": "https://www.pexels.com/video/pouring-coffee-on-a-cup-9356233/",
+      "pauseLabel": "Pausar video",
+      "playLabel": "Reproducir video"
     },
     "catalog": {
       "title": "Sabores de Kahua",

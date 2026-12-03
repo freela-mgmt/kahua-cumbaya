@@ -19,8 +19,8 @@
       "text": "Build/export and browser review required. Lighthouse enabled; no baseline website. Tests, lint, coverage and Storybook disabled. GitHub Pages preview at https://freela-mgmt.github.io/kahua-cumbaya/; no Firebase deployment."
     },
     {
-      "title": "Immersive coffee hero",
-      "text": "Procedural illustrative cup rendered by a lazy React Three Fiber / Three.js adapter. GSAP ScrollTrigger controls rotation, with demand rendering and capped DPR. infra.hero.provider=r3f is selected through HeroFactory. Reduced motion, saved data, WebGL failure and offscreen state retain a local SVG poster. No 3D asset downloads, no continuous loop; content and contact remain HTML."
+      "title": "Coffee video hero",
+      "text": "Native muted video from Pexels, locally hosted and compressed to 720p/24fps without audio. Credit/license in reference/media-manifest.json. Desktop autoplay pauses offscreen and offers a pause control. Mobile, reduced motion, saved data, playback errors and blocked autoplay retain a WebP poster. Three.js/R3F hero code and dependencies removed. Text and CTAs remain HTML."
     }
   ]
 }

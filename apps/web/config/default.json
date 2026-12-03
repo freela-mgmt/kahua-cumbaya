@@ -13,9 +13,6 @@
     },
     "cart": {
       "provider": "local-demo"
-    },
-    "hero": {
-      "provider": "r3f"
     }
   }
 }

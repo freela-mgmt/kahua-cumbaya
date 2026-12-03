@@ -12,6 +12,6 @@ Content: apps/web/content/es-EC/site.json. Theme: design-assets/tokens.json. Doc
 
 Public repository contains implementation and licensed media only. Commercial research and outreach remain outside this repository. GitHub Pages preview does not authorize outreach sending or Firebase deployment.
 
-## Experimental 3D hero
+## Coffee video hero
 
-The coffee hero uses React Three Fiber / Three.js with GSAP ScrollTrigger, an original procedural cup and a local SVG poster. It renders on demand, caps DPR at 1.5 and unmounts offscreen. Reduced motion, saved data or context failure retain the poster. The illustrative cup does not represent the restaurant’s actual crockery. Renderer selection: infra.hero.provider=r3f through HeroFactory. React/Three dependencies are isolated in the hero infra adapter; client UI loads it lazily through the composition root.
+Locally hosted 8-second muted coffee footage by Phillip Dillow (Pexels), with a WebP poster, desktop playback/pause control and offscreen pause. Mobile, reduced-motion and saved-data users receive the poster. Native video replaces the previous 3D experiment; R3F/Three dependencies were removed. License/provenance: reference/media-manifest.json.

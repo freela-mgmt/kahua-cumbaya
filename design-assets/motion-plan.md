@@ -10,3 +10,7 @@ Emil/ask-emil route: animate for subtle section entrances and press feedback, th
 | Menu filtering / focus / FAQ | Reading and direct actions | Immediate native updates | No decorative delays |
 
 No parallax, smooth-scroll hijacking, looping motion or hero content hiding. CTA visible from initial server render.
+
+## Current hero video — 2026-12-03
+
+Native 8-second muted loop conveys the coffee offer. No scroll scrubbing or forced motion. Desktop only, pause/play control, pause offscreen. Mobile/reduced motion/save-data/error use matching poster. Native playback replaces 3D; text/CTA stay static. Source/licensing in reference/media-manifest.json.
