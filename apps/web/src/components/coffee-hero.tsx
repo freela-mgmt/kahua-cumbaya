@@ -26,9 +26,9 @@ export function CoffeeHero({basePath,videoSrc,posterSrc,label,sourceUrl,pauseLab
   },[allowed,visible,paused,failed]);
   const rendered=allowed&&!failed;
   return <figure ref={panel} data-coffee-video className="absolute inset-0">
-    <img src={basePath+posterSrc} alt="" width="1440" height="810" fetchPriority="high" className="h-full w-full object-cover object-center"/>
+    <img src={basePath+posterSrc} alt="" width="1920" height="1080" fetchPriority="high" className="h-full w-full object-cover object-center"/>
     {rendered&&<video ref={video} src={basePath+videoSrc} poster={basePath+posterSrc} muted loop playsInline preload="none" aria-hidden="true" onPlaying={()=>{setHasFrame(true);setPlaying(true);}} onPause={()=>setPlaying(false)} onError={()=>setFailed(true)} className={'absolute inset-0 h-full w-full object-cover transition-opacity duration-240 '+(hasFrame?'opacity-100':'opacity-0')}/>}
-    <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-ink/95 via-ink/65 to-ink/20"/>
+    <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/55 to-transparent"/>
     <figcaption className="absolute bottom-5 right-5 z-20 flex flex-wrap items-center justify-end gap-3 text-xs text-paper md:bottom-7 md:right-8">
       <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink/70 px-4 py-3 underline underline-offset-4">{label}</a>
       {rendered&&<button type="button" onClick={()=>{if(playing)setPaused(true);else {setPaused(false);void video.current?.play().catch(()=>setPlaying(false));}}} className="min-h-12 rounded-full border border-paper/40 bg-ink/70 px-4 py-3" aria-pressed={paused}>{playing?pauseLabel:playLabel}</button>}

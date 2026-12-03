@@ -20,7 +20,7 @@
     },
     {
       "title": "Coffee video hero",
-      "text": "Native muted video from Pexels, locally hosted and compressed to 720p/24fps without audio. Credit/license in reference/media-manifest.json. Desktop autoplay pauses offscreen and offers a pause control. Mobile, reduced motion, saved data, playback errors and blocked autoplay retain a WebP poster. Three.js/R3F hero code and dependencies removed. Text and CTAs remain HTML."
+      "text": "Full-viewport, edge-to-edge native video hero with transparent overlay navigation. Locally hosted 1080p/25fps espresso footage by Rajat Sahu (Pexels), no audio, matching 1920px poster. Credit/license in reference/media-manifest.json. Desktop playback pauses offscreen and offers a pause control. Mobile, reduced motion, saved data or errors retain the poster. No WebGL or 3D dependencies. Hero uses 100svh and has no enclosing gutter or rounded corners; following sections retain the content grid."
     }
   ]
 }

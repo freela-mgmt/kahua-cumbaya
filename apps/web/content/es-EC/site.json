@@ -195,10 +195,10 @@
       "text": "Sabores árabes, desayunos y café en Cumbayá. Elige algo rico y disfruta el momento.",
       "button": "Explorar el menú",
       "imageId": "hero",
-      "videoSrc": "/media/coffee-hero.mp4",
-      "posterSrc": "/media/coffee-poster.webp",
+      "videoSrc": "/media/espresso-hero-1080.mp4",
+      "posterSrc": "/media/espresso-poster-1920.webp",
       "mediaLabel": "Video ilustrativo · Pexels",
-      "sourceUrl": "https://www.pexels.com/video/pouring-coffee-on-a-cup-9356233/",
+      "sourceUrl": "https://www.pexels.com/video/close-up-of-espresso-pouring-from-machine-40206486/",
       "pauseLabel": "Pausar video",
       "playLabel": "Reproducir video"
     },

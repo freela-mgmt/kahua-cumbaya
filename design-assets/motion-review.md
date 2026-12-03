@@ -30,3 +30,9 @@ Verdict: Approve for the experiment. GSAP alone writes rotation: scroll y/z with
 Review plan: verify playback, pause/resume, offscreen pause, mobile poster without video download, reduced motion, contrast and fallback. No content or CTA entrance delay. Final browser results recorded in research handoff.
 
 Browser result: desktop native video plays muted in a loop; manual pause returns paused=true; scrolling to footer pauses playback. At 390px the video element is absent and the poster loads, with no horizontal overflow. Reduced motion on desktop also removes the video. The hero text and menu link remain legible on both layouts. Approved for publication.
+
+## Fullscreen clarity revision — 2026-12-03
+
+The user requested sharper footage and a full-visible-area hero. Replaced the source clip (inherent soft focus), exported at 1080p CRF20, replaced the poster, and removed the hero content gutter/rounded rectangle. Transparent navigation and preview notice overlay the video; hero height is 100svh with stable mobile viewport behavior. Playback, pause and reduced-motion behavior unchanged. No new entrance effect or parallax.
+
+The replacement media uses distinct filenames (espresso-hero-1080.mp4 / espresso-poster-1920.webp) so existing visitors do not retain the earlier low-resolution media from cache. Native pause/offscreen behavior retained. Fullscreen bounds must equal viewport origin/width/height; interior menu/detail pages retain ordinary navigation.

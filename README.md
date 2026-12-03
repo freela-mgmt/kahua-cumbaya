@@ -14,4 +14,6 @@ Public repository contains implementation and licensed media only. Commercial re
 
 ## Coffee video hero
 
-Locally hosted 8-second muted coffee footage by Phillip Dillow (Pexels), with a WebP poster, desktop playback/pause control and offscreen pause. Mobile, reduced-motion and saved-data users receive the poster. Native video replaces the previous 3D experiment; R3F/Three dependencies were removed. License/provenance: reference/media-manifest.json.
+Locally hosted 8-second muted espresso footage by Rajat Sahu (Pexels), with a WebP poster, full-viewport edge-to-edge desktop playback/pause control and offscreen pause. Mobile, reduced-motion and saved-data users receive the poster. Native video replaces the previous 3D experiment; R3F/Three dependencies were removed. License/provenance: reference/media-manifest.json.
+
+The hero and transparent navigation span the entire initial viewport (100svh), outside the content grid. 1080p footage with a high-quality 1920px poster replaces the prior soft-focus clip. Subsequent pages keep the bounded content layout.
