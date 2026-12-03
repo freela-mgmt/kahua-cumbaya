@@ -191,10 +191,12 @@
     },
     "hero": {
       "eyebrow": "COMIDA ÁRABE & CAFÉ / CUMBAYÁ",
-      "title": "Una mesa.\nMuchos sabores.",
-      "text": "Desayunos, café y cocina árabe en Cumbayá. Descubre nuestra propuesta y conversemos sobre lo que se te antoja hoy.",
+      "title": "Un café.\nOtra dimensión.",
+      "text": "Sabores árabes, desayunos y café en Cumbayá. Empieza con una pausa; sigue con lo que más se te antoje.",
       "button": "Explorar el menú",
-      "imageId": "hero"
+      "imageId": "hero",
+      "sceneLabel": "El ritual del café",
+      "sceneHint": "Una ilustración de nuestra pausa favorita."
     },
     "catalog": {
       "title": "Sabores de Kahua",

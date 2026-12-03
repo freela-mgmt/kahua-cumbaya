@@ -1,5 +1,5 @@
 import { z } from 'zod';
-export const configSchema = z.object({ basePath: z.string().refine(v => v === '' || /^\/[a-zA-Z0-9/-]+$/.test(v)), siteUrl: z.url(), infra: z.object({ config: z.object({ provider: z.enum(['json', 'env']) }), cart:z.object({provider:z.literal('local-demo')}).optional(), cms: z.object({ provider: z.string(), json: z.object({ locale: z.string() }) }) }) });
+export const configSchema = z.object({ basePath: z.string().refine(v => v === '' || /^\/[a-zA-Z0-9/-]+$/.test(v)), siteUrl: z.url(), infra: z.object({ hero:z.object({provider:z.enum(['r3f'])}).default({provider:'r3f'}), config: z.object({ provider: z.enum(['json', 'env']) }), cart:z.object({provider:z.literal('local-demo')}).optional(), cms: z.object({ provider: z.string(), json: z.object({ locale: z.string() }) }) }) });
 export type SiteConfig = z.infer<typeof configSchema>;
 export interface ConfigManager { get(): SiteConfig; }
 export class JsonConfigManager implements ConfigManager { constructor(private readonly input: unknown) {} get() { return configSchema.parse(this.input); } }

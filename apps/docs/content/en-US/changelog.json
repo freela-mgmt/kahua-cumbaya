@@ -1,4 +1,4 @@
 {
   "title": "Changelog",
-  "body": "# Changelog\n\n## Unreleased\n\nImplementation changes are present in the working tree.\n\n## Commit history\n\n- Generate implementation changelog (3dac2e9)\n- Build Kahua Spanish restaurant preview from Premium Editorial (f331bf9)\n"
+  "body": "# Changelog\n\n## Unreleased\n\nImplementation changes are present in the working tree.\n\n## Commit history\n\n- Document Kahua browser and motion verification (56cc273)\n- Generate implementation changelog (3dac2e9)\n- Build Kahua Spanish restaurant preview from Premium Editorial (f331bf9)\n"
 }
